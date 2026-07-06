@@ -121,6 +121,54 @@
         </div>
     </section>
 
+    <!-- Location Section -->
+    <section id="location-section" class="py-5 bg-light">
+        <div class="container py-4">
+            <div class="text-center mb-5">
+                <h2 class="section-title display-6 fw-bold">¿Dónde nos ubicamos?</h2>
+                <p class="section-subtitle">Estamos en Pereira, Risaralda para atenderle</p>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="map-card">
+                        <div class="map-card-frame">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3972.450169822633!2d-75.6959124!3d4.8136958!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3887477f2fdb33%3A0xe5865d72a5c60119!2sTrazabilidad%20Analisis%20de%20Riesgos%20%7C%20TarSeguimientoGps!5e0!3m2!1ses!2sco!4v1"
+                                width="100%"
+                                height="450"
+                                style="border:0;"
+                                allowfullscreen=""
+                                loading="lazy"
+                                title="Ubicación TARSEGUIMIENTOGPS">
+                            </iframe>
+                        </div>
+                        <a href="https://www.google.com/maps/place/Trazabilidad+Analisis+de+Riesgos+%7C+TarSeguimientoGps/@4.8136828,-75.7062859,15z/data=!4m6!3m5!1s0x8e3887477f2fdb33:0xe5865d72a5c60119!8m2!3d4.8136958!4d-75.6959124!16s%2Fg%2F11ldsyrjpc?entry=ttu&g_ep=EgoyMDI2MDYyOS4wIKXMDSoASAFQAw%3D%3D"
+                           target="_blank" rel="noopener" class="map-card-footer">
+                            <div class="row align-items-center g-2">
+                                <div class="col-md-7">
+                                    <div class="d-flex align-items-center gap-2">
+                                        <span class="map-card-pin">
+                                            <i class="bi bi-geo-alt-fill"></i>
+                                        </span>
+                                        <div>
+                                            <strong>TARSEGUIMIENTOGPS</strong>
+                                            <p class="mb-0 small text-muted">Edificio Status, Cl. 21 #8-27 Ofi 503, Pereira, Risaralda</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-5 text-md-end mt-2 mt-md-0">
+                                    <span class="btn btn-primary rounded-pill px-4">
+                                        <i class="bi bi-box-arrow-up-right me-2"></i>Abrir en Google Maps
+                                    </span>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- CTA Section -->
     <section class="py-5" style="background: linear-gradient(135deg, #2264cf, #2281cf);">
         <div class="container py-4 text-center text-white">

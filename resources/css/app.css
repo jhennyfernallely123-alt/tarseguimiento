@@ -165,6 +165,73 @@ body {
     box-shadow: 0 6px 20px rgba(37, 211, 102, 0.6);
 }
 
+/* Location Map Card */
+.map-card {
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    background: #fff;
+    cursor: pointer;
+}
+
+.map-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 60px rgba(34, 100, 207, 0.2);
+}
+
+.map-card-frame iframe {
+    display: block;
+    width: 100%;
+    height: 420px;
+    transition: filter 0.3s ease;
+}
+
+.map-card:hover .map-card-frame iframe {
+    filter: brightness(1.03) saturate(1.05);
+}
+
+.map-card-footer {
+    display: block;
+    padding: 1.2rem 1.8rem;
+    background: white;
+    border-top: 3px solid var(--primary-color);
+    text-decoration: none;
+    color: inherit;
+    transition: background 0.3s ease;
+}
+
+.map-card-footer:hover {
+    background: #f0f4ff;
+}
+
+.map-card-footer .btn-primary {
+    pointer-events: none;
+}
+
+.map-card-pin {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: rgba(34, 100, 207, 0.1);
+    color: var(--primary-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+    flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
+    .map-card-frame iframe {
+        height: 260px;
+    }
+
+    .map-card-footer {
+        padding: 1rem 1.2rem;
+    }
+}
+
 /* Responsive */
 @media (max-width: 768px) {
     .hero-section {
