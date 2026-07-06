@@ -79,28 +79,34 @@
                         </div>
                     </div>
 
-                    <div class="mt-4">
-                        <h6 class="fw-bold mb-3">Síganos en redes sociales</h6>
-                        <div class="d-flex gap-3">
+                    <div class="mt-4 p-4 rounded-4 bg-light">
+                        <div class="mb-3">
+                            <h5 class="fw-bold mb-1">TARSEGUIMIENTOGPS</h5>
+                            <p class="text-muted mb-0 small">Trazabilidad, Análisis de Riesgos y Monitoreo de la Carga a nivel nacional.</p>
+                        </div>
+                        <hr class="my-3">
+                        <div class="d-flex align-items-center gap-3 mb-3">
+                            <span class="fw-semibold small text-nowrap">Síganos:</span>
                             <a href="https://www.instagram.com/tarseguimientogps" target="_blank" rel="noopener"
-                               class="btn btn-outline-dark rounded-circle d-inline-flex align-items-center justify-content-center" style="width:50px;height:50px;">
-                                <i class="bi bi-instagram fs-4"></i>
+                               class="btn btn-outline-dark rounded-circle d-inline-flex align-items-center justify-content-center" style="width:44px;height:44px;">
+                                <i class="bi bi-instagram"></i>
                             </a>
                             <a href="https://www.linkedin.com/in/jairo-rincon-gomez-32a15575/" target="_blank" rel="noopener"
-                               class="btn btn-outline-dark rounded-circle d-inline-flex align-items-center justify-content-center" style="width:50px;height:50px;">
-                                <i class="bi bi-linkedin fs-4"></i>
+                               class="btn btn-outline-dark rounded-circle d-inline-flex align-items-center justify-content-center" style="width:44px;height:44px;">
+                                <i class="bi bi-linkedin"></i>
                             </a>
                             <a href="https://wa.link/n3jzrs" target="_blank" rel="noopener"
-                               class="btn btn-outline-success rounded-circle d-inline-flex align-items-center justify-content-center" style="width:50px;height:50px;">
-                                <i class="bi bi-whatsapp fs-4"></i>
+                               class="btn btn-outline-success rounded-circle d-inline-flex align-items-center justify-content-center" style="width:44px;height:44px;">
+                                <i class="bi bi-whatsapp"></i>
                             </a>
                         </div>
-                    </div>
-                    <div class="mt-4">
-                        <a href="https://www.google.com/maps/place/Trazabilidad+Analisis+de+Riesgos+%7C+TarSeguimientoGps/@4.8136828,-75.7062859,15z/data=!4m6!3m5!1s0x8e3887477f2fdb33:0xe5865d72a5c60119!8m2!3d4.8136958!4d-75.6959124!16s%2Fg%2F11ldsyrjpc?entry=ttu&g_ep=EgoyMDI2MDYyOS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener"
-                           class="btn btn-outline-primary rounded-pill px-4">
-                            <i class="bi bi-box-arrow-up-right me-2"></i>Abrir en Google Maps
-                        </a>
+                        <div class="d-flex align-items-center gap-2">
+                            <i class="bi bi-geo-alt text-primary fs-5"></i>
+                            <span class="small">Edificio Status, Cl. 21 #8-27 Ofi 503, Pereira</span>
+                            <a href="https://www.google.com/maps/place/Trazabilidad+Analisis+de+Riesgos+%7C+TarSeguimientoGps/@4.8136828,-75.7062859,15z/data=!4m6!3m5!1s0x8e3887477f2fdb33:0xe5865d72a5c60119!8m2!3d4.8136958!4d-75.6959124!16s%2Fg%2F11ldsyrjpc?entry=ttu&g_ep=EgoyMDI2MDYyOS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener" class="btn btn-sm btn-outline-primary rounded-pill ms-auto">
+                                <i class="bi bi-box-arrow-up-right me-1"></i>Mapa
+                            </a>
+                        </div>
                     </div>
                 </div>
             </div>
