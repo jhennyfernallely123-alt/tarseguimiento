@@ -58,10 +58,27 @@
                         </div>
                         <div class="ms-3">
                             <h6 class="fw-bold mb-1">Dirección</h6>
-                            <p class="mb-1">Edificio Status, Cl. 21 #8-27 Oficina 503</p>
+                            <p class="mb-1">Edificio Status, Cl. 21 #8-27 Ofi 503</p>
                             <p class="mb-0">Pereira, Risaralda, Colombia</p>
                         </div>
                     </div>
+
+                    {{-- Mapa embebido --}}
+                    <div class="mt-4">
+                        <div class="rounded-4 overflow-hidden shadow-sm">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3972.450169822633!2d-75.6959124!3d4.8136958!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3887477f2fdb33%3A0xe5865d72a5c60119!2sTrazabilidad%20Analisis%20de%20Riesgos%20%7C%20TarSeguimientoGps!5e0!3m2!1ses!2sco!4v1"
+                                width="100%"
+                                height="280"
+                                style="border:0;"
+                                allowfullscreen=""
+                                loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"
+                                title="Ubicación TARSEGUIMIENTOGPS">
+                            </iframe>
+                        </div>
+                    </div>
+
                     <div class="mt-4">
                         <h6 class="fw-bold mb-3">Síganos en redes sociales</h6>
                         <div class="d-flex gap-3">
@@ -80,9 +97,9 @@
                         </div>
                     </div>
                     <div class="mt-4">
-                        <a href="https://maps.app.goo.gl/ZuGegi8UM5qE4SNu8" target="_blank" rel="noopener"
+                        <a href="https://www.google.com/maps/place/Trazabilidad+Analisis+de+Riesgos+%7C+TarSeguimientoGps/@4.8136828,-75.7062859,15z/data=!4m6!3m5!1s0x8e3887477f2fdb33:0xe5865d72a5c60119!8m2!3d4.8136958!4d-75.6959124!16s%2Fg%2F11ldsyrjpc?entry=ttu&g_ep=EgoyMDI2MDYyOS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener"
                            class="btn btn-outline-primary rounded-pill px-4">
-                            <i class="bi bi-geo-alt me-2"></i>Ver en Google Maps
+                            <i class="bi bi-box-arrow-up-right me-2"></i>Abrir en Google Maps
                         </a>
                     </div>
                 </div>
