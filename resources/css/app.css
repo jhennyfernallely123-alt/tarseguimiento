@@ -18,7 +18,6 @@ body {
 
 /* Hero Section */
 .hero-section {
-    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
     color: white;
     padding: 100px 0;
     position: relative;

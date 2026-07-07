@@ -4,7 +4,9 @@
 
 @section('content')
     <!-- Hero Section -->
-    <section class="hero-section">
+    <section class="hero-section"
+             style="background: linear-gradient(135deg, rgba(34,100,207,0.85), rgba(34,129,207,0.85)),
+                     url('{{ asset('assets/images/fondo1.png') }}') center center / cover no-repeat;">
         <div class="container">
             <div class="row align-items-center">
                 <div class="col-lg-7">
