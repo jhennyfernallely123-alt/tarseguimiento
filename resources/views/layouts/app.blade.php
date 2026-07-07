@@ -6,7 +6,7 @@
     <meta name="description" content="TARSEGUIMIENTOGPS - Trazabilidad, Análisis de Riesgos y Monitoreo de la Carga a nivel nacional">
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <title>@yield('title', 'TARSEGUIMIENTOGPS') - Trazabilidad y Monitoreo GPS</title>
-    <link rel="icon" href="{{ asset('assets/icons/favicon.ico') }}">
+    <link rel="icon" href="{{ asset('assets/images/logo.png') }}">
     @vite(['resources/css/app.css', 'resources/js/app.js'])
     @stack('styles')
 </head>

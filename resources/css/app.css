@@ -164,6 +164,34 @@ body {
     box-shadow: 0 6px 20px rgba(37, 211, 102, 0.6);
 }
 
+/* Proposal Card */
+.proposal-card {
+    background: #fff;
+    border-radius: 20px;
+    padding: 3rem 2rem;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+    border: 1px solid rgba(0,0,0,0.04);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.proposal-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 50px rgba(0,0,0,0.12);
+}
+
+.proposal-icon {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: rgba(220, 53, 69, 0.1);
+    color: #dc3545;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.5rem;
+    margin: 0 auto 1.5rem;
+}
+
 /* Location Map Card */
 .map-card {
     border-radius: 20px;

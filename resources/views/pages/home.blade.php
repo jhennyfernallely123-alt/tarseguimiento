@@ -171,6 +171,35 @@
         </div>
     </section>
 
+    <!-- Proposal Section -->
+    <section class="py-5">
+        <div class="container py-4">
+            <div class="text-center mb-5">
+                <h2 class="section-title display-6 fw-bold">Nuestra Propuesta</h2>
+                <p class="section-subtitle">Conozca nuestros servicios y tarifas en detalle</p>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="proposal-card text-center">
+                        <div class="proposal-icon">
+                            <i class="bi bi-filetype-pdf"></i>
+                        </div>
+                        <h4 class="fw-bold mb-2">Propuesta General de Servicios</h4>
+                        <p class="text-muted mb-4">
+                            Descargue nuestro documento completo con toda la información sobre
+                            trazabilidad, análisis de riesgos y monitoreo de carga a nivel nacional.
+                        </p>
+                        <a href="https://0037.cdnchimp.com/qr/PROD/68309e64ba4fec4c2f453d13/fm/propuesta_general.pdf"
+                           target="_blank" rel="noopener"
+                           class="btn btn-danger btn-lg rounded-pill px-5 fw-semibold shadow-sm">
+                            <i class="bi bi-download me-2"></i>Descargar Propuesta
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- CTA Section -->
     <section class="py-5" style="background: linear-gradient(135deg, #2264cf, #2281cf);">
         <div class="container py-4 text-center text-white">
